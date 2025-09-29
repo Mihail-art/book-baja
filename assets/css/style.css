@@ -1,0 +1,954 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+html, body {
+    overflow-x: hidden;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+@font-face {
+    font-family: 'Gilroy';
+    src: url('/assets/fonts/Gilroy-Regular.eot');
+    src: local('Gilroy Regular'), local('Gilroy-Regular'),
+        url('/assets/fonts/Gilroy-Regular.eot?#iefix') format('embedded-opentype'),
+        url('/assets/fonts/Gilroy-Regular.woff') format('woff'),
+        url('/assets/fonts/Gilroy-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@media (min-width: 1400px) {
+    .container, .container-lg, .container-md, .container-sm, .container-xl, .container-xxl {
+        max-width: 1445px;
+    }
+}
+
+.wrapper {
+    max-width: 1445px;
+    margin: 0 auto;
+    padding: 0 10px;
+    height: 100%;
+}
+
+.header__burger {
+    display: none;
+}
+
+.header {
+    background: #021527;
+    padding-top: 21px;
+    padding-bottom: 22px;
+}
+
+.header__block {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+.header__nav-list {
+    display: flex;
+    gap: 40px;
+}
+
+.header__nav-link {
+    font-family: "Inconsolata", monospace;
+    font-size: 16px;
+    font-style: medium;
+    line-height: auto;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+        -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+
+.header__nav-link:hover {
+    color: #BFA888;
+}
+
+.header__nav-link--active {
+    color: #BFA888;
+}
+
+.btn {
+    font-family: "Inconsolata", monospace;
+    font-size: 16px;
+    font-style: medium;
+    line-height: auto;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 20px 33px;
+    border: 1px solid #BFA888;
+    border-radius: 2px;
+        -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+
+.btn:hover {
+    background: #BFA888;
+    color: #021527;
+    text-decoration: none;
+}
+
+.header__burger.active span:nth-child(1) {
+    transform: rotate(45deg) translate(6px, 6px);
+}
+
+.header__burger.active span:nth-child(2) {
+    opacity: 0;
+}
+
+.header__burger.active span:nth-child(3) {
+    transform: rotate(-45deg) translate(8px, -8px);
+}
+
+
+
+/* Адаптивність */
+
+@media screen and (max-width: 680px) {
+
+    .banner__logo {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        padding: 20px !important;
+        justify-content: center !important;
+        gap: 20px !important;
+        align-items: center !important;
+    }
+
+    h1 {
+        max-width: 100% !important;
+    }
+
+    .banner__pretitle {
+        font-size: 12px !important;
+        letter-spacing: 5px !important;
+    }
+
+    .banner h1 {
+        font-size: 40px !important;
+        line-height: 44px !important;
+    }
+}
+
+@media screen and (max-width: 851px) {
+    h1 {
+        font-size: 60px !important;
+        line-height: 64px !important;
+    }
+
+    .banner__logo {
+        padding: 20px !important;
+    }
+
+    .banner {
+        height: 800px !important;
+    }
+}
+
+.book__icon img {
+    width: 100%;
+}
+
+@media screen and (max-width: 991px) {
+    .header__block--active .header__nav-list {
+        display: flex !important;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .footer__link--btn {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .social {
+        margin-right: 0 !important;
+    }
+
+    .form-section__item {
+        padding: 37px !important;
+    }
+
+    .advantages-n__number {
+        font-size: 46px !important;
+    }
+
+    .advantages-n__text {
+        font-size: 10px !important;
+        text-align: center;
+    }
+
+    .footer__links {
+        flex-direction: column;
+    }
+
+    .footer__links a {
+        margin-bottom: 20px;
+    }
+
+    .footer__link--bottom {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
+
+@media screen and (max-width: 1199px) {
+    .footer__left {
+        text-align: center;
+    }
+
+    .best__name {
+        font-size: 16px !important;
+    }
+
+    .best__price {
+        font-size: 12px;
+
+    }
+
+    .best__text {
+        font-size: 14px !important;
+        height: 74px !important;
+        line-height: 22px !important;
+    }
+
+    .best__info--icon span {
+        font-size: 12px !important;
+    }
+
+    .best__top {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .best__top--head {
+        width: 100%;
+        text-align: center;
+    }
+
+    .best__top--links {
+        flex-direction: column;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .more {
+        margin-right: 0 !important;
+        width: 100%;
+        text-align: center;
+    }
+
+    .best-slider__nav {
+        width: 100%;
+    }
+
+    .footer__text {
+        max-width: 100% !important;
+    }
+
+    .slick-slider.best-slider .slick-slide, .slick-slider.luxury-slider .slick-slide {
+        margin-right: 30px !important;
+        margin-right: 10px !important;
+        padding-left: 10px;
+    }
+
+    .best-slider .slick-list, .luxury-slider .slick-list {
+        margin-right: 0;
+        padding-right: 0;
+        width: 100%;
+    }
+
+    .best-slider .slick-slide:last-child, .luxury-slider .slick-slide:last-child {
+        margin-right: 0; /* Прибираємо відступ для останнього слайда */
+    }
+
+    .best__item {
+        overflow: hidden;
+    }
+
+    .best__img img {
+        width: 100%;
+        display: block;
+        object-fit: cover;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+    .header__burger {
+        display: block;
+        position: absolute;
+        right: 0;
+        top: 25px;
+        cursor: pointer;
+        
+    }
+
+    .col-12 {
+        margin-bottom: 30px;
+    }
+
+    .container, .container-lg, .container-md, .container-sm {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+
+    .header__nav-item {
+        text-align: left;
+    }
+
+    .header__burger span {
+        display: block;
+        width: 35px;
+        height: 2px;
+        margin-bottom: 8px;
+        background-color: #fff;
+        border-radius: 2px;
+    }
+
+    .header__nav {
+        display: none;
+    }
+
+    .header__btn {
+        display: none;
+    }
+
+    .header__block--active {
+        display: block;
+    }
+
+    .header__block--active .header__nav {
+        display: block;
+        padding: 20px 0;
+        text-align: center;
+    }
+
+    .header__block--active .header__btn {
+        display: inline-block;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+
+    .header__block--active .header__nav-list {
+        display: grid;
+        grid-template-columns: 2fr 2fr 2fr;
+    }
+}
+
+.banner {
+    background: url("../img/banner.png") no-repeat center;
+    background-size: cover;
+    padding-top: 139px;
+    padding-bottom: 32px;
+    height: 900px;
+}
+
+.banner__pretitle {
+    font-family: "Inconsolata", monospace;
+    font-size: 24px;
+    font-style: medium;
+    line-height: auto;
+    color: #BFA888;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    margin-bottom: 34px;
+}
+
+h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 86px;
+    line-height: 90px;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    max-width: 879px;
+}
+
+.banner__logo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 67px;
+    border: 1px solid #BFA888;
+    width: -webkit-fill-available;
+}
+
+.banner__block {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    height: 100%;
+}
+
+.advantages {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    background: #021527;
+}
+
+.advantages__item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+}
+
+.advantages__icon {
+    border: 1px solid #BFA888;
+    border-radius: 2px;
+    min-width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.advantages__title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 24px;
+    color: #BFA888;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    line-height: normal;
+}
+
+.advantages__text {
+    font-family: 'Gilroy';
+    font-size: 15px;
+    line-height: 22px;
+    color: #ffffff;
+}
+
+.advantages__block {
+    display: flex;
+    justify-content: space-between;
+}
+
+.book {
+    padding-top: 55px;
+    padding-bottom: 103px;
+}
+
+.book__pretitle {
+    font-family: "Inconsolata", monospace;
+    font-size: 20px;
+    line-height: auto;
+    letter-spacing: 10px;
+    color: #BFA888;
+    text-transform: uppercase;
+    margin-bottom: 27px;
+}
+
+h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 52px;
+    line-height: auto;
+    color: #021527;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #333333;
+    margin-bottom: 61px;
+}
+
+.book__item {
+    padding: 18px;
+    padding-bottom: 44px;
+    border: 1px solid #BFA888;
+    border-radius: 6px;
+}
+
+.book__item img {
+    max-width: 100%;
+    border-radius: 3px;
+    margin-bottom: 32px;
+}
+
+.book__item--title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 24px;
+    line-height: auto;
+    text-transform: uppercase;
+    color: #BFA888;
+}
+
+.book__item--text {
+    font-family: 'Gilroy';
+    font-size: 16px;
+    line-height: 28px;
+    color: #333333;
+    margin-top: 12px;
+}
+
+
+.best {
+    background: url('../img/best-bg.png') no-repeat center;
+    background-size: cover;
+    padding-top: 106px;
+    padding-bottom: 83px;
+}
+
+.best__pretitle {
+    font-family: "Inconsolata", monospace;
+    font-size: 20px;
+    font-style: medium;
+    line-height: auto;
+    color: #BFA888;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    margin-bottom: 26px;
+}
+
+.best__title {
+    color: #ffffff;
+    margin-bottom: 0;
+}
+
+.best__top {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    padding-bottom: 89px;
+}
+
+.more a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #BFA888;
+    font-family: "Inconsolata", monospace;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.best__info {
+    padding-top: 48px;
+}
+
+.best__price {
+    font-family: "Inconsolata", monospace;
+    line-height: auto;
+    letter-spacing: 2px;
+    color: #BFA888;
+    margin-bottom: 21px;
+}
+
+.best__name--user {
+    font-family: "Gilroy", monospace;
+    font-size: 16px;
+    line-height: auto;
+    letter-spacing: 2px;
+    color: #BFA888;
+    text-transform: capitalize;
+}
+
+.best__name {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 26px;
+    line-height: auto;
+    color: #d9d9d9;
+    text-transform: uppercase;
+    margin-bottom: 27px;
+}
+
+.best__top--links {
+    display: flex;
+    align-items: flex-end;
+}
+
+.best__top--links .more {
+    margin-right: 62px;
+}
+
+.best-prev img {
+    padding-right: 8px;
+}
+
+.best-next img {
+    padding-left: 8px;
+}
+
+.best__name span {
+    color: #BFA888;
+}
+
+.best__name--separator {
+    margin-left: 14px;
+    margin-right: 14px;
+}
+
+.best__text {
+    font-family: 'Gilroy';
+    font-size: 17px;
+    height: 84px;
+    line-height: 28px;
+    color: #ffffff;
+    margin-bottom: 28px;
+}
+
+.best__info--bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 17px;
+    border-top: 1px solid #BFA888;
+}
+
+.best__info--icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.best__info--icon span {
+    margin-left: 8px;
+    font-family: "Inconsolata", monospace;
+    font-size: 16px;
+    line-height: auto;
+    color: #BFA888;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.best__img img {
+    width: 100%;
+}
+
+/* стилі контейнера слайдера */
+.best-slider, .luxury-slider { 
+  margin: 0; 
+}
+
+/* Slick робить .slick-slide display:block — щоб відступ працював, ставимо margin-right */
+.best-slider .slick-slide, .luxury-slider .slick-slide {
+  margin-right: 73px; /* Ось потрібний відступ між слайдами */
+  box-sizing: border-box;
+}
+
+/* Щоб прибрати зайвий відступ після останнього елементу — компенсуємо його лівим паддінгом списку */
+.best-slider .slick-list, .luxury-slider .slick-list {
+  margin-right: -73px;
+}
+
+/* Невелике вирівнювання ваших блоків усередині слайду */
+.best__item {
+  display: block;
+  overflow: hidden;
+}
+
+/* Додаткові приклади стилів (при потребі підлаштуйте під ваш дизайн) */
+.best__img img { width: 100%; display: block; }
+
+.best-slider__nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.best-slider__nav button {
+  width: 80px;
+  height: 80px;
+  border: 1px solid #BFA888;
+  border-radius: 80px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.3s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.best-slider__nav button:hover {
+  background: rgba(191, 168, 136, 0.1);
+}
+
+.advantages-n {
+    padding-top: 72px;
+    padding-bottom: 72px;
+    background: #F6F3EE;
+}
+
+.advantages-n__item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 100%;
+    justify-content: center;
+    width: 212px;
+}
+
+.advantages-n__text {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Inconsolata", monospace;
+    font-size: 20px;
+    line-height: auto;
+    letter-spacing: 2px;
+    color: #333333;
+    width: 100%;
+}
+
+.advantages-n__number {
+    font-family: "Cormorant Infant", serif;
+    font-size: 96px;
+    line-height: auto;
+    color: #BFA888;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.advantages-n .wrapper {
+    max-width: 1297px;
+    margin: 0 auto;
+}
+
+.advantages-n__block {
+    display: flex;
+    justify-content: space-between;
+}
+
+.advantages-n__block {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.luxury {
+    padding-top: 162px;
+    padding-bottom: 172px;
+}
+
+.luxury h2 {
+    color: #333333;
+}
+
+.luxury .best__name {
+    color: #333333;
+    font-family: "Cormorant Infant", serif;
+    height: 52px;
+}
+
+.loxury .best__text {
+    height: auto;
+}
+
+.form-section {
+    padding-top: 67px;
+    padding-bottom: 139px;
+    background: url('../img/form-bg.png') no-repeat center;
+    background-size: cover;
+}
+
+.form-section__item {
+    padding: 37px 63px;
+    background: #ffffff;
+}
+
+.form-section__title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 52px;
+    line-height: auto;
+    color: #333333;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 38px;
+}
+
+.form-section__subtitle {
+    font-family: "Inconsolata", monospace;
+    font-size: 20px;
+    line-height: auto;
+    letter-spacing: 10px;
+    color: #BFA888;
+    text-transform: uppercase;
+    margin-bottom: 27px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 20px 25px;
+    border: 1px solid #BFA888;
+    border-radius: 3px;
+    font-family: 'Gilroy';
+    font-size: 16px;
+    line-height: auto;
+    color: #333333;
+    margin-bottom: 12px;
+}
+
+textarea {
+    resize: none;
+    height: 120px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border: 1px solid #BFA888;
+}
+
+input::placeholder, textarea::placeholder {
+    font-family: 'Gilroy';
+    font-size: 16px;
+    line-height: auto;
+    color: #333333;
+}
+
+form .btn {
+    display: block;
+    width: 100%;
+    background: #BFA888;
+}
+
+form .btn:hover {
+    background: #021527;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer {
+    background: url('../img/best-bg.png') no-repeat center;
+    background-size: cover;
+    padding-top: 32px;
+    padding-bottom: 59px;
+}
+
+.footer__text {
+    font-family: 'Gilroy';
+    font-size: 16px;
+    line-height: auto;
+    color: #fefbfb50;
+    max-width: 310px;
+    margin-top: 22px;
+}
+
+.footer__links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 46px;
+    border-bottom: 1px solid #BFA888;
+    margin-bottom: 57px;
+}
+
+.footer__links a {
+    font-family: "Inconsolata", monospace;
+    font-size: 16px;
+    font-style: medium;
+    line-height: auto;
+    color: #ffffff;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+        -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+}
+
+.footer__links a:hover {
+    color: #BFA888;
+}
+
+.footer__link--bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.footer__link--btn {
+    display: flex;
+    align-items: center;
+}
+
+.social {
+    margin-right: 131px;
+}
+
+.social a {
+    margin-right: 28px;
+}
+
+.social a:last-child {
+    margin-right: 0;
+}
+
+.footer__link--bottom .links a {
+    font-family: "Inconsolata", monospace;
+    font-size: 16px;
+    font-style: medium;
+    line-height: auto;
+    color: #BFA888;
+    text-decoration: none;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+        -webkit-transition: all 0.4s;
+    -o-transition: all 0.4s;
+    transition: all 0.4s;
+    margin-right: 58px;
+}
+
+.footer__link--bottom .links a:hover {
+    color: #ffffff;
+}
+
+.footer__link--bottom .links a:last-child {
+    margin-right: 0;
+}
+
